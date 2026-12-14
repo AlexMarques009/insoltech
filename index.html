@@ -73,8 +73,17 @@
             transform: scale(1.1);
         }
 
-        .service-card:hover {
-            transform: translateY(-5px);
+        .instagram-float {
+            position: fixed;
+            bottom: 98px;
+            right: 24px;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+
+        .instagram-float:hover {
+            transform: scale(1.1);
         }
         
         @keyframes bounce-slow {
@@ -480,7 +489,7 @@
                             </div>
                         </div>
                         <div class="group relative overflow-hidden rounded-xl shadow-md aspect-[4/3] bg-black">
-                            <video src="carro eletrico.mp4" controls class="w-full h-full object-cover"></video>
+                            <video src="carro eletrico.mp4" autoplay loop muted playsinline controls class="w-full h-full object-cover"></video>
                         </div>
                     </div>
                 </div>
@@ -585,7 +594,7 @@
                     </li>
                     <li class="flex items-center gap-3">
                         <i data-lucide="phone" class="h-5 w-5 text-brand-yellow flex-shrink-0"></i>
-                        <span class="font-semibold text-white">(83) 8705-1225</span>
+                        <span class="font-semibold text-white">(83) 8705-1225</span>                          
                     </li>
                     <li class="flex items-center gap-3">
                         <i data-lucide="mail" class="h-5 w-5 text-brand-yellow flex-shrink-0"></i>
@@ -594,10 +603,10 @@
                 </ul>
             </div>
         </div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-slate-900 text-center text-xs text-slate-600">
-            <p>&copy; 2026 Insoltech's. Todos os direitos reservados.</p>
-        </div>
-    </footer>
+    <!-- Botão Flutuante Instagram -->
+    <a href="https://www.instagram.com/insoltechs/" target="_blank" rel="noopener noreferrer" class="instagram-float bg-gradient-to-tr from-yellow-500 via-pink-500 to-purple-600 text-white rounded-full p-4 flex items-center justify-center shadow-lg cursor-pointer animate-bounce-slow" aria-label="Seguir no Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+    </a>
 
     <!-- Botão Flutuante WhatsApp -->
     <a href="#" class="whatsapp-link whatsapp-float bg-green-500 hover:bg-green-600 text-white rounded-full p-4 flex items-center justify-center shadow-lg cursor-pointer animate-bounce-slow" aria-label="Falar no WhatsApp" data-msg="Olá, vi o seu site e gostaria de um orçamento.">
